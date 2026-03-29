@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tradeast Global Limited | Engineering Consultancy & Project Management</title>
+    <meta name="description" content="Tradeast Global Limited - Expert Engineering Consultancy, Project Management, and International Trade services based in Hong Kong.">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        
+        :root {
+            --primary: #0a3d62;
+            --accent: #00a8e8;
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f8f9fa;
+        }
+        
+        header {
+            background: linear-gradient(rgba(10, 61, 98, 0.9), rgba(10, 61, 98, 0.95)), url('https://picsum.photos/1920/1080?random=1') center/cover no-repeat;
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: white;
+            text-decoration: none;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+        
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(10, 61, 98, 0.85), rgba(10, 61, 98, 0.9)), url('https://picsum.photos/1920/1080?random=1') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding-top: 80px;
+        }
+        
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 2.5rem;
+            opacity: 0.95;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 16px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+        }
+        
+        .cta-button:hover {
+            background: #0088c0;
+            transform: translateY(-3px);
+        }
+        
+        section {
+            padding: 100px 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h2 {
+            font-size: 2.8rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: var(--primary);
+        }
+        
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+        
+        .service-card {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .service-card h3 {
+            color: var(--primary);
+            margin: 1.5rem 0 1rem;
+            font-size: 1.5rem;
+        }
+        
+        .about {
+            background: white;
+        }
+        
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        .projects {
+            background: #f8f9fa;
+        }
+        
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .project-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+        }
+        
+        .project-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        
+        .contact {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+        }
+        
+        form {
+            max-width: 600px;
+            margin: 0 auto;
+            display: grid;
+            gap: 1.2rem;
+        }
+        
+        input, textarea {
+            padding: 14px 18px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+        
+        footer {
+            background: #0a2a44;
+            color: #ccc;
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 0.95rem;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.6rem; }
+            .about-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <a href="#" class="logo">Tradeast Global</a>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Engineering Excellence.<br>Global Trade Solutions.</h1>
+            <p>Tradeast Global Limited delivers professional engineering consultancy, project management, and international trade services from our base in Hong Kong.</p>
+            <a href="#contact" class="cta-button">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="services">
+                <div class="service-card">
+                    <h3>Engineering Consultancy</h3>
+                    <p>Expert technical advice, feasibility studies, design solutions, and compliance support across civil, mechanical, electrical, and industrial engineering projects.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Project Management</h3>
+                    <p>End-to-end project delivery — planning, scheduling, cost control, risk management, and successful execution of complex infrastructure and development projects.</p>
+                </div>
+                <div class="service-card">
+                    <h3>International Trade</h3>
+                    <p>Sourcing, procurement, logistics coordination, and facilitation of global trade operations with a strong network across Asia and beyond.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div>
+                    <h2>About Tradeast Global Limited</h2>
+                    <p>Based in Hong Kong, Tradeast Global Limited is a dynamic company specializing in engineering consultancy, professional project management, and international trade facilitation.</p>
+                    <p>We combine technical expertise with commercial insight to help clients achieve their goals efficiently and sustainably in the Asia-Pacific region and globally.</p>
+                    <p>Our team brings decades of experience across multiple industries, ensuring reliable, innovative, and cost-effective solutions.</p>
+                </div>
+                <div>
+                    <img src="https://picsum.photos/600/500?random=2" alt="Tradeast Global team and projects" style="width:100%; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,0.1);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>Featured Projects</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <img src="https://picsum.photos/600/400?random=3" alt="Infrastructure Project">
+                    <div style="padding:25px;">
+                        <h3>Infrastructure Development</h3>
+                        <p>Project management and engineering consultancy for major regional infrastructure initiatives.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://picsum.photos/600/400?random=4" alt="Industrial Project">
+                    <div style="padding:25px;">
+                        <h3>Industrial Facility Setup</h3>
+                        <p>End-to-end consultancy and trade support for new manufacturing facilities in Asia.</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://picsum.photos/600/400?random=5" alt="Trade Project">
+                    <div style="padding:25px;">
+                        <h3>Global Supply Chain Optimization</h3>
+                        <p>Successful international trade and procurement projects across multiple sectors.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p style="font-size:1.2rem; margin-bottom:3rem; opacity:0.9;">Ready to discuss your next project? Let's connect.</p>
+            
+            <form action="https://formspree.io/f/your-form-id" method="POST"> <!-- Replace with your form handler (e.g. Formspree, Getform, or your own backend) -->
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Email Address" required>
+                <input type="text" name="company" placeholder="Company (optional)">
+                <textarea name="message" rows="6" placeholder="Tell us about your project..." required></textarea>
+                <button type="submit" class="cta-button" style="width:100%; border:none; cursor:pointer;">Send Message</button>
+            </form>
+
+            <p style="margin-top: 3rem; font-size:1.1rem;">
+                📍 ROOM 1405, 135 BONHAM STRAND TRADE CENTRE, 135 BONHAM STRAND, SHEUNG WANHong Kong<br>
+                📧 support@tradeastglobal.com<br>
+                📞 +852 3956 9770 
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Tradeast Global Limited. All rights reserved.</p>
+        <p>Registered in Hong Kong | Company Limited by Shares</p>
+        <p style="margin-top:10px; font-size:0.9rem;">This is a professional services website. For official company information, please refer to the Hong Kong Companies Registry.</p>
+    </footer>
+
+</body>
+</html>
